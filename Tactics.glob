@@ -1,0 +1,1257 @@
+DIGEST e0a7e5b492311e174c5ef761bec9c6ac
+FLF.Tactics
+R23:26 LF.Poly <> <> lib
+R52:56 LF.Lists <> <> lib
+prf 68:73 <> silly1
+R91:93 Corelib.Init.Datatypes <> nat ind
+binder 85:85 <> n:1
+binder 87:87 <> m:2
+R102:105 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R98:100 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R97:97 LF.Tactics <> n:1 var
+R101:101 LF.Tactics <> m:2 var
+R107:109 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R106:106 LF.Tactics <> n:1 var
+R110:110 LF.Tactics <> m:2 var
+prf 164:169 <> silly2
+R190:192 Corelib.Init.Datatypes <> nat ind
+binder 180:180 <> n:3
+binder 182:182 <> m:4
+binder 184:184 <> o:5
+binder 186:186 <> p:6
+R204:207 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R200:202 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R199:199 LF.Tactics <> n:3 var
+R203:203 LF.Tactics <> m:4 var
+R208:208 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R231:239 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R214:217 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R210:212 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R209:209 LF.Tactics <> n:3 var
+R213:213 LF.Tactics <> m:4 var
+R223:225 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R218:218 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R220:220 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R222:222 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R219:219 LF.Tactics <> n:3 var
+R221:221 LF.Tactics <> o:5 var
+R226:226 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R228:228 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R230:230 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R227:227 LF.Tactics <> m:4 var
+R229:229 LF.Tactics <> p:6 var
+R245:247 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R240:240 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R242:242 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R244:244 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R241:241 LF.Tactics <> n:3 var
+R243:243 LF.Tactics <> o:5 var
+R248:248 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R250:250 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R252:252 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R249:249 LF.Tactics <> m:4 var
+R251:251 LF.Tactics <> p:6 var
+prf 326:332 <> silly2a
+R350:352 Corelib.Init.Datatypes <> nat ind
+binder 344:344 <> n:7
+binder 346:346 <> m:8
+R373:380 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R365:367 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R360:360 LF.Poly <> :::'('_x_','_x_')' not
+R362:362 LF.Poly <> :::'('_x_','_x_')' not
+R364:364 LF.Poly <> :::'('_x_','_x_')' not
+R361:361 LF.Tactics <> n:7 var
+R363:363 LF.Tactics <> n:7 var
+R368:368 LF.Poly <> :::'('_x_','_x_')' not
+R370:370 LF.Poly <> :::'('_x_','_x_')' not
+R372:372 LF.Poly <> :::'('_x_','_x_')' not
+R369:369 LF.Tactics <> m:8 var
+R371:371 LF.Tactics <> m:8 var
+R381:381 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R428:436 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R396:398 Corelib.Init.Datatypes <> nat ind
+binder 390:390 <> q:9
+binder 392:392 <> r:10
+R415:418 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R407:409 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R402:402 LF.Poly <> :::'('_x_','_x_')' not
+R404:404 LF.Poly <> :::'('_x_','_x_')' not
+R406:406 LF.Poly <> :::'('_x_','_x_')' not
+R403:403 LF.Tactics <> q:9 var
+R405:405 LF.Tactics <> q:9 var
+R410:410 LF.Poly <> :::'('_x_','_x_')' not
+R412:412 LF.Poly <> :::'('_x_','_x_')' not
+R414:414 LF.Poly <> :::'('_x_','_x_')' not
+R411:411 LF.Tactics <> r:10 var
+R413:413 LF.Tactics <> r:10 var
+R422:424 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R419:419 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R421:421 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R420:420 LF.Tactics <> q:9 var
+R425:425 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R427:427 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R426:426 LF.Tactics <> r:10 var
+R440:442 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R437:437 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R439:439 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R438:438 LF.Tactics <> n:7 var
+R443:443 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R445:445 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R444:444 LF.Tactics <> m:8 var
+prf 519:526 <> silly_ex
+binder 537:537 <> p:11
+R544:544 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R590:598 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 552:552 <> n:12
+R568:571 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R561:563 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R555:558 LF.Basics <> even def
+R560:560 LF.Tactics <> n:12 var
+R564:567 LF.Basics <> true constr
+R582:584 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R572:575 LF.Basics <> even def
+R578:578 Corelib.Init.Datatypes <> S constr
+R580:580 LF.Tactics <> n:12 var
+R585:589 LF.Basics <> false constr
+R599:599 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R640:648 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 607:607 <> n:13
+R624:627 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R616:618 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R610:613 LF.Basics <> even def
+R615:615 LF.Tactics <> n:13 var
+R619:623 LF.Basics <> false constr
+R633:635 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R628:630 LF.Basics <> odd def
+R632:632 LF.Tactics <> n:13 var
+R636:639 LF.Basics <> true constr
+R662:669 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R655:657 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R649:652 LF.Basics <> even def
+R654:654 LF.Tactics <> p:11 var
+R658:661 LF.Basics <> true constr
+R679:681 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R670:672 LF.Basics <> odd def
+R675:675 Corelib.Init.Datatypes <> S constr
+R677:677 LF.Tactics <> p:11 var
+R682:685 LF.Basics <> true constr
+prf 766:771 <> silly3
+R789:791 Corelib.Init.Datatypes <> nat ind
+binder 783:783 <> n:14
+binder 785:785 <> m:15
+R804:807 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R800:802 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R799:799 LF.Tactics <> n:14 var
+R803:803 LF.Tactics <> m:15 var
+R809:811 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R808:808 LF.Tactics <> m:15 var
+R812:812 LF.Tactics <> n:14 var
+R873:875 LF.Poly <> rev def
+prf 887:899 <> rev_exercise1
+R918:921 LF.Poly <> list ind
+R923:925 Corelib.Init.Datatypes <> nat ind
+binder 911:911 <> l:16
+binder 913:914 <> l':17
+R943:946 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R934:936 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R933:933 LF.Tactics <> l:16 var
+R937:939 LF.Poly <> rev def
+R941:942 LF.Tactics <> l':17 var
+R949:951 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R947:948 LF.Tactics <> l':17 var
+R952:954 LF.Poly <> rev def
+R956:956 LF.Tactics <> l:16 var
+R996:1009 LF.Poly <> rev_involutive thm
+R996:1009 LF.Poly <> rev_involutive thm
+R996:1009 LF.Poly <> rev_involutive thm
+def 1070:1085 <> trans_eq_example
+R1111:1113 Corelib.Init.Datatypes <> nat ind
+binder 1097:1097 <> a:18
+binder 1099:1099 <> b:19
+binder 1101:1101 <> c:20
+binder 1103:1103 <> d:21
+binder 1105:1105 <> e:22
+binder 1107:1107 <> f:23
+R1134:1141 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1126:1128 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1121:1121 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1123:1123 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1125:1125 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1122:1122 LF.Tactics <> a:18 var
+R1124:1124 LF.Tactics <> b:19 var
+R1129:1129 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1131:1131 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1133:1133 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1130:1130 LF.Tactics <> c:20 var
+R1132:1132 LF.Tactics <> d:21 var
+R1155:1162 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1147:1149 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1142:1142 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1144:1144 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1146:1146 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1143:1143 LF.Tactics <> c:20 var
+R1145:1145 LF.Tactics <> d:21 var
+R1150:1150 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1152:1152 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1154:1154 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1151:1151 LF.Tactics <> e:22 var
+R1153:1153 LF.Tactics <> f:23 var
+R1168:1170 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1163:1163 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1165:1165 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1167:1167 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1164:1164 LF.Tactics <> a:18 var
+R1166:1166 LF.Tactics <> b:19 var
+R1171:1171 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1173:1173 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1175:1175 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1172:1172 LF.Tactics <> e:22 var
+R1174:1174 LF.Tactics <> f:23 var
+prf 1255:1262 <> trans_eq
+binder 1274:1274 <> X:24
+R1291:1291 LF.Tactics <> X:24 var
+binder 1283:1283 <> x:25
+binder 1285:1285 <> y:26
+binder 1287:1287 <> z:27
+R1304:1307 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1300:1302 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1299:1299 LF.Tactics <> x:25 var
+R1303:1303 LF.Tactics <> y:26 var
+R1313:1316 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1309:1311 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1308:1308 LF.Tactics <> y:26 var
+R1312:1312 LF.Tactics <> z:27 var
+R1318:1320 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1317:1317 LF.Tactics <> x:25 var
+R1321:1321 LF.Tactics <> z:27 var
+def 1420:1436 <> trans_eq_example'
+R1462:1464 Corelib.Init.Datatypes <> nat ind
+binder 1448:1448 <> a:28
+binder 1450:1450 <> b:29
+binder 1452:1452 <> c:30
+binder 1454:1454 <> d:31
+binder 1456:1456 <> e:32
+binder 1458:1458 <> f:33
+R1485:1492 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1477:1479 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1472:1472 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1474:1474 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1476:1476 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1473:1473 LF.Tactics <> a:28 var
+R1475:1475 LF.Tactics <> b:29 var
+R1480:1480 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1482:1482 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1484:1484 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1481:1481 LF.Tactics <> c:30 var
+R1483:1483 LF.Tactics <> d:31 var
+R1506:1513 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1498:1500 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1493:1493 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1495:1495 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1497:1497 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1494:1494 LF.Tactics <> c:30 var
+R1496:1496 LF.Tactics <> d:31 var
+R1501:1501 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1503:1503 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1505:1505 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1502:1502 LF.Tactics <> e:32 var
+R1504:1504 LF.Tactics <> f:33 var
+R1519:1521 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1514:1514 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1516:1516 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1518:1518 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1515:1515 LF.Tactics <> a:28 var
+R1517:1517 LF.Tactics <> b:29 var
+R1522:1522 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1524:1524 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1526:1526 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1523:1523 LF.Tactics <> e:32 var
+R1525:1525 LF.Tactics <> f:33 var
+R1597:1597 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1599:1599 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1601:1601 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1579:1586 LF.Tactics <> trans_eq thm
+R1597:1597 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1599:1599 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1601:1601 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1579:1586 LF.Tactics <> trans_eq thm
+def 1641:1658 <> trans_eq_example''
+R1684:1686 Corelib.Init.Datatypes <> nat ind
+binder 1670:1670 <> a:34
+binder 1672:1672 <> b:35
+binder 1674:1674 <> c:36
+binder 1676:1676 <> d:37
+binder 1678:1678 <> e:38
+binder 1680:1680 <> f:39
+R1707:1714 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1699:1701 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1694:1694 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1696:1696 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1698:1698 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1695:1695 LF.Tactics <> a:34 var
+R1697:1697 LF.Tactics <> b:35 var
+R1702:1702 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1704:1704 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1706:1706 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1703:1703 LF.Tactics <> c:36 var
+R1705:1705 LF.Tactics <> d:37 var
+R1728:1735 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1720:1722 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1715:1715 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1717:1717 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1719:1719 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1716:1716 LF.Tactics <> c:36 var
+R1718:1718 LF.Tactics <> d:37 var
+R1723:1723 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1725:1725 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1727:1727 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1724:1724 LF.Tactics <> e:38 var
+R1726:1726 LF.Tactics <> f:39 var
+R1741:1743 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1736:1736 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1738:1738 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1740:1740 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1737:1737 LF.Tactics <> a:34 var
+R1739:1739 LF.Tactics <> b:35 var
+R1744:1744 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1746:1746 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1748:1748 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1745:1745 LF.Tactics <> e:38 var
+R1747:1747 LF.Tactics <> f:39 var
+R1807:1807 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1809:1809 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1811:1811 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1807:1807 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1809:1809 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R1811:1811 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+def 1890:1906 <> trans_eq_exercise
+R1928:1930 Corelib.Init.Datatypes <> nat ind
+binder 1918:1918 <> n:40
+binder 1920:1920 <> m:41
+binder 1922:1922 <> o:42
+binder 1924:1924 <> p:43
+R1954:1961 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1939:1942 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1953:1953 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1938:1938 LF.Tactics <> m:41 var
+R1943:1950 LF.Basics <> minustwo def
+R1952:1952 LF.Tactics <> o:42 var
+R1973:1980 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1962:1962 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1968:1971 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1964:1966 LF.Basics <> ::nat_scope:x_'+'_x not
+R1963:1963 LF.Tactics <> n:40 var
+R1967:1967 LF.Tactics <> p:43 var
+R1972:1972 LF.Tactics <> m:41 var
+R1981:1981 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1987:1991 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2002:2002 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1983:1985 LF.Basics <> ::nat_scope:x_'+'_x not
+R1982:1982 LF.Tactics <> n:40 var
+R1986:1986 LF.Tactics <> p:43 var
+R1992:1999 LF.Basics <> minustwo def
+R2001:2001 LF.Tactics <> o:42 var
+prf 2096:2106 <> S_injective
+R2124:2126 Corelib.Init.Datatypes <> nat ind
+binder 2118:2118 <> n:44
+binder 2120:2120 <> m:45
+R2143:2146 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2137:2139 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2134:2134 Corelib.Init.Datatypes <> S constr
+R2136:2136 LF.Tactics <> n:44 var
+R2140:2140 Corelib.Init.Datatypes <> S constr
+R2142:2142 LF.Tactics <> m:45 var
+R2148:2150 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2147:2147 LF.Tactics <> n:44 var
+R2151:2151 LF.Tactics <> m:45 var
+R2198:2200 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2201:2204 Corelib.Init.Peano <> pred abbrev
+R2207:2207 Corelib.Init.Datatypes <> S constr
+R2198:2200 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2201:2204 Corelib.Init.Peano <> pred abbrev
+R2207:2207 Corelib.Init.Datatypes <> S constr
+prf 2293:2304 <> S_injective'
+R2322:2324 Corelib.Init.Datatypes <> nat ind
+binder 2316:2316 <> n:46
+binder 2318:2318 <> m:47
+R2341:2344 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2335:2337 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2332:2332 Corelib.Init.Datatypes <> S constr
+R2334:2334 LF.Tactics <> n:46 var
+R2338:2338 Corelib.Init.Datatypes <> S constr
+R2340:2340 LF.Tactics <> m:47 var
+R2346:2348 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2345:2345 LF.Tactics <> n:46 var
+R2349:2349 LF.Tactics <> m:47 var
+prf 2422:2434 <> injection_ex1
+R2454:2456 Corelib.Init.Datatypes <> nat ind
+binder 2446:2446 <> n:48
+binder 2448:2448 <> m:49
+binder 2450:2450 <> o:50
+R2477:2480 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2469:2471 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2464:2464 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R2466:2466 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R2468:2468 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R2465:2465 LF.Tactics <> n:48 var
+R2467:2467 LF.Tactics <> m:49 var
+R2472:2472 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R2474:2474 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R2476:2476 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R2473:2473 LF.Tactics <> o:50 var
+R2475:2475 LF.Tactics <> o:50 var
+R2482:2484 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2481:2481 LF.Tactics <> n:48 var
+R2485:2485 LF.Tactics <> m:49 var
+def 2592:2604 <> injection_ex3
+binder 2616:2616 <> X:51
+R2635:2635 LF.Tactics <> X:51 var
+binder 2627:2627 <> x:52
+binder 2629:2629 <> y:53
+binder 2631:2631 <> z:54
+R2645:2648 LF.Poly <> list ind
+R2650:2650 LF.Tactics <> X:51 var
+binder 2639:2639 <> l:55
+binder 2641:2641 <> j:56
+R2678:2685 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2669:2671 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2659:2662 LF.Poly <> :::x_'::'_x not
+R2658:2658 LF.Tactics <> x:52 var
+R2664:2667 LF.Poly <> :::x_'::'_x not
+R2663:2663 LF.Tactics <> y:53 var
+R2668:2668 LF.Tactics <> l:55 var
+R2673:2676 LF.Poly <> :::x_'::'_x not
+R2672:2672 LF.Tactics <> z:54 var
+R2677:2677 LF.Tactics <> j:56 var
+R2696:2703 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2687:2689 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2686:2686 LF.Tactics <> j:56 var
+R2691:2694 LF.Poly <> :::x_'::'_x not
+R2690:2690 LF.Tactics <> z:54 var
+R2695:2695 LF.Tactics <> l:55 var
+R2705:2707 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2704:2704 LF.Tactics <> x:52 var
+R2708:2708 LF.Tactics <> y:53 var
+def 2881:2896 <> discriminate_ex3
+binder 2908:2908 <> X:57
+R2927:2927 LF.Tactics <> X:57 var
+binder 2919:2919 <> x:58
+binder 2921:2921 <> y:59
+binder 2923:2923 <> z:60
+R2937:2940 LF.Poly <> list ind
+R2942:2942 LF.Tactics <> X:57 var
+binder 2931:2931 <> l:61
+binder 2933:2933 <> j:62
+R2966:2973 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2961:2963 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2951:2954 LF.Poly <> :::x_'::'_x not
+R2950:2950 LF.Tactics <> x:58 var
+R2956:2959 LF.Poly <> :::x_'::'_x not
+R2955:2955 LF.Tactics <> y:59 var
+R2960:2960 LF.Tactics <> l:61 var
+R2964:2965 LF.Poly <> :::'['_']' not
+R2975:2977 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2974:2974 LF.Tactics <> x:58 var
+R2978:2978 LF.Tactics <> z:60 var
+prf 3046:3052 <> eqb_0_l
+binder 3063:3063 <> n:63
+R3079:3082 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3072:3074 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3067:3070 LF.Basics <> ::nat_scope:x_'=?'_x not
+R3071:3071 LF.Tactics <> n:63 var
+R3075:3078 LF.Basics <> true constr
+R3084:3086 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3083:3083 LF.Tactics <> n:63 var
+prf 3225:3231 <> f_equal
+binder 3243:3243 <> A:64
+binder 3245:3245 <> B:65
+R3261:3264 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3260:3260 LF.Tactics <> A:64 var
+R3265:3265 LF.Tactics <> B:65 var
+binder 3256:3256 <> f:66
+R3275:3275 LF.Tactics <> A:64 var
+binder 3269:3269 <> x:67
+binder 3271:3271 <> y:68
+R3288:3291 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3284:3286 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3283:3283 LF.Tactics <> x:67 var
+R3287:3287 LF.Tactics <> y:68 var
+R3295:3297 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3292:3292 LF.Tactics <> f:66 var
+R3294:3294 LF.Tactics <> x:67 var
+R3298:3298 LF.Tactics <> f:66 var
+R3300:3300 LF.Tactics <> y:68 var
+prf 3374:3394 <> eq_implies_succ_equal
+R3412:3414 Corelib.Init.Datatypes <> nat ind
+binder 3406:3406 <> n:69
+binder 3408:3408 <> m:70
+R3427:3430 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3423:3425 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3422:3422 LF.Tactics <> n:69 var
+R3426:3426 LF.Tactics <> m:70 var
+R3431:3431 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3435:3439 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3443:3443 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3432:3432 Corelib.Init.Datatypes <> S constr
+R3434:3434 LF.Tactics <> n:69 var
+R3440:3440 Corelib.Init.Datatypes <> S constr
+R3442:3442 LF.Tactics <> m:70 var
+R3477:3483 LF.Tactics <> f_equal thm
+R3477:3483 LF.Tactics <> f_equal thm
+prf 3509:3530 <> eq_implies_succ_equal'
+R3548:3550 Corelib.Init.Datatypes <> nat ind
+binder 3542:3542 <> n:71
+binder 3544:3544 <> m:72
+R3563:3566 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3559:3561 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3558:3558 LF.Tactics <> n:71 var
+R3562:3562 LF.Tactics <> m:72 var
+R3567:3567 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3571:3575 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3579:3579 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3568:3568 Corelib.Init.Datatypes <> S constr
+R3570:3570 LF.Tactics <> n:71 var
+R3576:3576 Corelib.Init.Datatypes <> S constr
+R3578:3578 LF.Tactics <> m:72 var
+prf 3639:3643 <> S_inj
+R3661:3663 Corelib.Init.Datatypes <> nat ind
+binder 3655:3655 <> n:73
+binder 3657:3657 <> m:74
+R3671:3674 LF.Basics <> bool ind
+binder 3667:3667 <> b:75
+R3702:3709 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3682:3682 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3697:3700 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3683:3683 LF.Basics <> ::nat_scope:x_'=?'_x not
+R3687:3692 LF.Basics <> ::nat_scope:x_'=?'_x not
+R3696:3696 LF.Basics <> ::nat_scope:x_'=?'_x not
+R3684:3684 Corelib.Init.Datatypes <> S constr
+R3686:3686 LF.Tactics <> n:73 var
+R3693:3693 Corelib.Init.Datatypes <> S constr
+R3695:3695 LF.Tactics <> m:74 var
+R3701:3701 LF.Tactics <> b:75 var
+R3710:3710 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3717:3720 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3712:3715 LF.Basics <> ::nat_scope:x_'=?'_x not
+R3711:3711 LF.Tactics <> n:73 var
+R3716:3716 LF.Tactics <> m:74 var
+R3721:3721 LF.Tactics <> b:75 var
+prf 3786:3791 <> silly4
+R3813:3815 Corelib.Init.Datatypes <> nat ind
+binder 3803:3803 <> n:76
+binder 3805:3805 <> m:77
+binder 3807:3807 <> p:78
+binder 3809:3809 <> q:79
+R3823:3823 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3838:3846 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3829:3832 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3825:3827 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3824:3824 LF.Tactics <> n:76 var
+R3828:3828 LF.Tactics <> m:77 var
+R3834:3836 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3833:3833 LF.Tactics <> p:78 var
+R3837:3837 LF.Tactics <> q:79 var
+R3852:3859 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3848:3850 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3847:3847 LF.Tactics <> m:77 var
+R3851:3851 LF.Tactics <> n:76 var
+R3861:3863 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3860:3860 LF.Tactics <> q:79 var
+R3864:3864 LF.Tactics <> p:78 var
+prf 3971:3988 <> specialize_example
+binder 3999:3999 <> n:80
+R4002:4002 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4022:4026 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 4010:4010 <> m:81
+R4018:4020 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4014:4016 LF.Basics <> ::nat_scope:x_'*'_x not
+R4013:4013 LF.Tactics <> m:81 var
+R4017:4017 LF.Tactics <> n:80 var
+R4028:4030 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4027:4027 LF.Tactics <> n:80 var
+R4091:4098 LF.Induction <> mult_1_l thm
+R4091:4098 LF.Induction <> mult_1_l thm
+R4091:4098 LF.Induction <> mult_1_l thm
+prf 4131:4151 <> nth_error_always_none
+R4167:4170 LF.Poly <> list ind
+R4172:4174 Corelib.Init.Datatypes <> nat ind
+binder 4163:4163 <> l:82
+R4182:4182 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4213:4217 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 4190:4190 <> i:83
+R4206:4208 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4193:4201 LF.Poly <> nth_error def
+R4205:4205 LF.Tactics <> i:83 var
+R4203:4203 LF.Tactics <> l:82 var
+R4209:4212 Corelib.Init.Datatypes <> None constr
+R4219:4221 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4218:4218 LF.Tactics <> l:82 var
+R4222:4223 LF.Poly <> :::'['_']' not
+def 4397:4415 <> trans_eq_example'''
+R4441:4443 Corelib.Init.Datatypes <> nat ind
+binder 4427:4427 <> a:84
+binder 4429:4429 <> b:85
+binder 4431:4431 <> c:86
+binder 4433:4433 <> d:87
+binder 4435:4435 <> e:88
+binder 4437:4437 <> f:89
+R4464:4471 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4456:4458 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4451:4451 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4453:4453 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4455:4455 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4452:4452 LF.Tactics <> a:84 var
+R4454:4454 LF.Tactics <> b:85 var
+R4459:4459 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4461:4461 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4463:4463 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4460:4460 LF.Tactics <> c:86 var
+R4462:4462 LF.Tactics <> d:87 var
+R4485:4492 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4477:4479 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4472:4472 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4474:4474 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4476:4476 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4473:4473 LF.Tactics <> c:86 var
+R4475:4475 LF.Tactics <> d:87 var
+R4480:4480 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4482:4482 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4484:4484 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4481:4481 LF.Tactics <> e:88 var
+R4483:4483 LF.Tactics <> f:89 var
+R4498:4500 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4493:4493 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4495:4495 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4497:4497 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4494:4494 LF.Tactics <> a:84 var
+R4496:4496 LF.Tactics <> b:85 var
+R4501:4501 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4503:4503 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4505:4505 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4502:4502 LF.Tactics <> e:88 var
+R4504:4504 LF.Tactics <> f:89 var
+R4580:4580 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4582:4582 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4584:4584 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4562:4569 LF.Tactics <> trans_eq thm
+R4580:4580 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4582:4582 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4584:4584 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R4562:4569 LF.Tactics <> trans_eq thm
+prf 4642:4657 <> double_injective
+binder 4668:4668 <> n:90
+binder 4670:4670 <> m:91
+R4697:4700 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4686:4688 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4678:4683 LF.Induction <> double def
+R4685:4685 LF.Tactics <> n:90 var
+R4689:4694 LF.Induction <> double def
+R4696:4696 LF.Tactics <> m:91 var
+R4702:4704 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4701:4701 LF.Tactics <> n:90 var
+R4705:4705 LF.Tactics <> m:91 var
+prf 5143:5150 <> eqb_true
+binder 5161:5161 <> n:92
+binder 5163:5163 <> m:93
+R5185:5188 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5170:5170 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5177:5180 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5172:5175 LF.Basics <> ::nat_scope:x_'=?'_x not
+R5171:5171 LF.Tactics <> n:92 var
+R5176:5176 LF.Tactics <> m:93 var
+R5181:5184 LF.Basics <> true constr
+R5190:5192 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5189:5189 LF.Tactics <> n:92 var
+R5193:5193 LF.Tactics <> m:93 var
+R5608:5611 Corelib.Init.Peano <> plus abbrev
+prf 5623:5640 <> plus_n_n_injective
+binder 5651:5651 <> n:94
+binder 5653:5653 <> m:95
+R5673:5676 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5665:5667 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5661:5663 LF.Basics <> ::nat_scope:x_'+'_x not
+R5660:5660 LF.Tactics <> n:94 var
+R5664:5664 LF.Tactics <> n:94 var
+R5669:5671 LF.Basics <> ::nat_scope:x_'+'_x not
+R5668:5668 LF.Tactics <> m:95 var
+R5672:5672 LF.Tactics <> m:95 var
+R5678:5680 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5677:5677 LF.Tactics <> n:94 var
+R5681:5681 LF.Tactics <> m:95 var
+R6075:6083 LF.Induction <> plus_n_Sm thm
+R6075:6083 LF.Induction <> plus_n_Sm thm
+R6075:6083 LF.Induction <> plus_n_Sm thm
+R6116:6124 LF.Induction <> plus_n_Sm thm
+R6116:6124 LF.Induction <> plus_n_Sm thm
+R6116:6124 LF.Induction <> plus_n_Sm thm
+prf 6229:6250 <> double_injective_take2
+binder 6261:6261 <> n:96
+binder 6263:6263 <> m:97
+R6289:6296 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6278:6280 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6270:6275 LF.Induction <> double def
+R6277:6277 LF.Tactics <> n:96 var
+R6281:6286 LF.Induction <> double def
+R6288:6288 LF.Tactics <> m:97 var
+R6298:6300 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6297:6297 LF.Tactics <> n:96 var
+R6301:6301 LF.Tactics <> m:97 var
+R6769:6772 Corelib.Init.Peano <> plus abbrev
+prf 6782:6792 <> sub_add_leb
+binder 6803:6803 <> n:98
+binder 6805:6805 <> m:99
+R6822:6825 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6815:6817 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6809:6813 LF.Basics <> ::nat_scope:x_'<=?'_x not
+R6808:6808 LF.Tactics <> n:98 var
+R6814:6814 LF.Tactics <> m:99 var
+R6818:6821 LF.Basics <> true constr
+R6837:6839 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6826:6826 LF.Basics <> ::nat_scope:x_'+'_x not
+R6832:6835 LF.Basics <> ::nat_scope:x_'+'_x not
+R6828:6830 LF.Basics <> ::nat_scope:x_'-'_x not
+R6827:6827 LF.Tactics <> m:99 var
+R6831:6831 LF.Tactics <> n:98 var
+R6836:6836 LF.Tactics <> n:98 var
+R6840:6840 LF.Tactics <> m:99 var
+R7034:7040 LF.Induction <> add_0_r thm
+R7034:7040 LF.Induction <> add_0_r thm
+R7217:7224 LF.Induction <> add_comm thm
+R7229:7229 LF.Basics <> ::nat_scope:x_'-'_x not
+R7235:7235 Corelib.Init.Datatypes <> S constr
+R7217:7224 LF.Induction <> add_comm thm
+R7229:7229 LF.Basics <> ::nat_scope:x_'-'_x not
+R7235:7235 Corelib.Init.Datatypes <> S constr
+R7217:7224 LF.Induction <> add_comm thm
+R7229:7229 LF.Basics <> ::nat_scope:x_'-'_x not
+R7235:7235 Corelib.Init.Datatypes <> S constr
+R7280:7287 LF.Induction <> add_comm thm
+R7297:7297 LF.Basics <> ::nat_scope:x_'-'_x not
+R7280:7287 LF.Induction <> add_comm thm
+R7297:7297 LF.Basics <> ::nat_scope:x_'-'_x not
+R7280:7287 LF.Induction <> add_comm thm
+R7297:7297 LF.Basics <> ::nat_scope:x_'-'_x not
+prf 7367:7386 <> nth_error_after_last
+R7402:7404 Corelib.Init.Datatypes <> nat ind
+binder 7398:7398 <> n:100
+binder 7408:7408 <> X:101
+R7423:7426 LF.Poly <> list ind
+R7428:7428 LF.Tactics <> X:101 var
+binder 7419:7419 <> l:102
+R7448:7455 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7444:7446 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7436:7441 LF.Poly <> length def
+R7443:7443 LF.Tactics <> l:102 var
+R7447:7447 LF.Tactics <> n:100 var
+R7469:7471 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7456:7464 LF.Poly <> nth_error def
+R7468:7468 LF.Tactics <> n:100 var
+R7466:7466 LF.Tactics <> l:102 var
+R7472:7475 Corelib.Init.Datatypes <> None constr
+R7940:7943 Corelib.Init.Peano <> mult abbrev
+def 7958:7963 <> square
+binder 7965:7965 <> n:103
+R7971:7973 LF.Basics <> ::nat_scope:x_'*'_x not
+R7970:7970 LF.Tactics <> n:103 var
+R7974:7974 LF.Tactics <> n:103 var
+prf 7984:7994 <> square_mult
+binder 8005:8005 <> n:104
+binder 8007:8007 <> m:105
+R8028:8030 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8014:8019 LF.Tactics <> square def
+R8023:8025 LF.Basics <> ::nat_scope:x_'*'_x not
+R8022:8022 LF.Tactics <> n:104 var
+R8026:8026 LF.Tactics <> m:105 var
+R8039:8041 LF.Basics <> ::nat_scope:x_'*'_x not
+R8031:8036 LF.Tactics <> square def
+R8038:8038 LF.Tactics <> n:104 var
+R8042:8047 LF.Tactics <> square def
+R8049:8049 LF.Tactics <> m:105 var
+R8082:8087 LF.Tactics <> square def
+R8108:8111 LF.Basics <> ::nat_scope:x_'*'_x not
+R8117:8117 LF.Basics <> ::nat_scope:x_'*'_x not
+R8104:8106 LF.Basics <> ::nat_scope:x_'*'_x not
+R8113:8115 LF.Basics <> ::nat_scope:x_'*'_x not
+R8135:8137 LF.Basics <> ::nat_scope:x_'*'_x not
+R8131:8133 LF.Basics <> ::nat_scope:x_'*'_x not
+R8127:8129 LF.Basics <> ::nat_scope:x_'*'_x not
+R8108:8111 LF.Basics <> ::nat_scope:x_'*'_x not
+R8117:8117 LF.Basics <> ::nat_scope:x_'*'_x not
+R8104:8106 LF.Basics <> ::nat_scope:x_'*'_x not
+R8113:8115 LF.Basics <> ::nat_scope:x_'*'_x not
+R8135:8137 LF.Basics <> ::nat_scope:x_'*'_x not
+R8131:8133 LF.Basics <> ::nat_scope:x_'*'_x not
+R8127:8129 LF.Basics <> ::nat_scope:x_'*'_x not
+R8165:8172 LF.Induction <> mul_comm thm
+R8176:8176 LF.Basics <> ::nat_scope:x_'*'_x not
+R8165:8172 LF.Induction <> mul_comm thm
+R8176:8176 LF.Basics <> ::nat_scope:x_'*'_x not
+R8165:8172 LF.Induction <> mul_comm thm
+R8176:8176 LF.Basics <> ::nat_scope:x_'*'_x not
+R8216:8218 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8206:8209 LF.Basics <> ::nat_scope:x_'*'_x not
+R8215:8215 LF.Basics <> ::nat_scope:x_'*'_x not
+R8211:8213 LF.Basics <> ::nat_scope:x_'*'_x not
+R8224:8226 LF.Basics <> ::nat_scope:x_'*'_x not
+R8220:8222 LF.Basics <> ::nat_scope:x_'*'_x not
+R8216:8218 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8206:8209 LF.Basics <> ::nat_scope:x_'*'_x not
+R8215:8215 LF.Basics <> ::nat_scope:x_'*'_x not
+R8211:8213 LF.Basics <> ::nat_scope:x_'*'_x not
+R8224:8226 LF.Basics <> ::nat_scope:x_'*'_x not
+R8220:8222 LF.Basics <> ::nat_scope:x_'*'_x not
+R8261:8270 LF.Induction <> mult_assoc thm
+R8261:8270 LF.Induction <> mult_assoc thm
+R8261:8270 LF.Induction <> mult_assoc thm
+R8323:8332 LF.Induction <> mult_assoc thm
+R8323:8332 LF.Induction <> mult_assoc thm
+R8323:8332 LF.Induction <> mult_assoc thm
+R8376:8385 LF.Induction <> mult_assoc thm
+R8376:8385 LF.Induction <> mult_assoc thm
+R8376:8385 LF.Induction <> mult_assoc thm
+def 8427:8429 <> foo
+R8436:8438 Corelib.Init.Datatypes <> nat ind
+binder 8432:8432 <> x:106
+prf 8453:8464 <> silly_fact_1
+binder 8475:8475 <> m:107
+R8491:8493 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8487:8489 LF.Basics <> ::nat_scope:x_'+'_x not
+R8482:8484 LF.Tactics <> foo def
+R8486:8486 LF.Tactics <> m:107 var
+R8505:8507 LF.Basics <> ::nat_scope:x_'+'_x not
+R8494:8496 LF.Tactics <> foo def
+R8500:8502 LF.Basics <> ::nat_scope:x_'+'_x not
+R8499:8499 LF.Tactics <> m:107 var
+R8540:8542 LF.Tactics <> foo def
+def 8575:8582 <> sillyfun
+R8589:8591 Corelib.Init.Datatypes <> nat ind
+binder 8585:8585 <> n:108
+R8596:8599 LF.Basics <> bool ind
+R8612:8615 LF.Basics <> ::nat_scope:x_'=?'_x not
+R8611:8611 LF.Tactics <> n:108 var
+R8642:8645 LF.Basics <> ::nat_scope:x_'=?'_x not
+R8641:8641 LF.Tactics <> n:108 var
+R8668:8672 LF.Basics <> false constr
+R8653:8657 LF.Basics <> false constr
+R8623:8627 LF.Basics <> false constr
+prf 8684:8697 <> sillyfun_false
+R8712:8714 Corelib.Init.Datatypes <> nat ind
+binder 8708:8708 <> n:109
+R8731:8733 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8721:8728 LF.Tactics <> sillyfun def
+R8730:8730 LF.Tactics <> n:109 var
+R8734:8738 LF.Basics <> false constr
+R8769:8776 LF.Tactics <> sillyfun def
+R8794:8797 LF.Basics <> ::nat_scope:x_'=?'_x not
+R8794:8797 LF.Basics <> ::nat_scope:x_'=?'_x not
+R8852:8855 LF.Basics <> ::nat_scope:x_'=?'_x not
+R8852:8855 LF.Basics <> ::nat_scope:x_'=?'_x not
+def 8928:8932 <> split
+binder 8935:8935 <> X:110
+binder 8937:8937 <> Y:111
+R8952:8955 LF.Poly <> list ind
+R8959:8961 LF.Poly <> ::type_scope:x_'*'_x not
+R8958:8958 LF.Tactics <> X:110 var
+R8962:8962 LF.Tactics <> Y:111 var
+binder 8948:8948 <> l:112
+R8983:8983 LF.Poly <> ::type_scope:x_'*'_x not
+R8990:8994 LF.Poly <> ::type_scope:x_'*'_x not
+R9001:9001 LF.Poly <> ::type_scope:x_'*'_x not
+R8984:8987 LF.Poly <> list ind
+R8989:8989 LF.Tactics <> X:110 var
+R8995:8998 LF.Poly <> list ind
+R9000:9000 LF.Tactics <> Y:111 var
+R9014:9014 LF.Tactics <> l:112 var
+R9025:9026 LF.Poly <> :::'['_']' not
+R9031:9031 LF.Poly <> :::'('_x_','_x_')' not
+R9034:9035 LF.Poly <> :::'('_x_','_x_')' not
+R9038:9038 LF.Poly <> :::'('_x_','_x_')' not
+R9032:9033 LF.Poly <> :::'['_']' not
+R9036:9037 LF.Poly <> :::'['_']' not
+R9050:9053 LF.Poly <> :::x_'::'_x not
+R9044:9044 LF.Poly <> :::'('_x_','_x_')' not
+R9046:9047 LF.Poly <> :::'('_x_','_x_')' not
+R9049:9049 LF.Poly <> :::'('_x_','_x_')' not
+R9071:9075 LF.Tactics <> split:113 def
+R9092:9092 LF.Poly <> :::'('_x_','_x_')' not
+R9095:9096 LF.Poly <> :::'('_x_','_x_')' not
+R9099:9099 LF.Poly <> :::'('_x_','_x_')' not
+R9104:9104 LF.Poly <> :::'('_x_','_x_')' not
+R9112:9113 LF.Poly <> :::'('_x_','_x_')' not
+R9121:9121 LF.Poly <> :::'('_x_','_x_')' not
+R9106:9109 LF.Poly <> :::x_'::'_x not
+R9115:9118 LF.Poly <> :::x_'::'_x not
+prf 9153:9165 <> combine_split
+binder 9176:9176 <> X:115
+binder 9178:9178 <> Y:116
+R9185:9188 LF.Poly <> list ind
+R9192:9194 LF.Poly <> ::type_scope:x_'*'_x not
+R9191:9191 LF.Tactics <> X:115 var
+R9195:9195 LF.Tactics <> Y:116 var
+binder 9181:9181 <> l:117
+binder 9199:9200 <> l1:118
+binder 9202:9203 <> l2:119
+R9228:9231 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9217:9219 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9210:9214 LF.Tactics <> split def
+R9216:9216 LF.Tactics <> l:117 var
+R9220:9220 LF.Poly <> :::'('_x_','_x_')' not
+R9223:9224 LF.Poly <> :::'('_x_','_x_')' not
+R9227:9227 LF.Poly <> :::'('_x_','_x_')' not
+R9221:9222 LF.Tactics <> l1:118 var
+R9225:9226 LF.Tactics <> l2:119 var
+R9245:9247 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9232:9238 LF.Poly <> combine def
+R9243:9244 LF.Tactics <> l2:119 var
+R9240:9241 LF.Tactics <> l1:118 var
+R9248:9248 LF.Tactics <> l:117 var
+R9488:9492 LF.Tactics <> split def
+R9488:9492 LF.Tactics <> split def
+def 9656:9664 <> sillyfun1
+R9671:9673 Corelib.Init.Datatypes <> nat ind
+binder 9667:9667 <> n:120
+R9678:9681 LF.Basics <> bool ind
+R9694:9697 LF.Basics <> ::nat_scope:x_'=?'_x not
+R9693:9693 LF.Tactics <> n:120 var
+R9723:9726 LF.Basics <> ::nat_scope:x_'=?'_x not
+R9722:9722 LF.Tactics <> n:120 var
+R9748:9752 LF.Basics <> false constr
+R9734:9737 LF.Basics <> true constr
+R9705:9708 LF.Basics <> true constr
+prf 9764:9772 <> eqb_true1
+R9789:9791 Corelib.Init.Datatypes <> nat ind
+binder 9783:9783 <> n:121
+binder 9785:9785 <> m:122
+R9813:9816 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9798:9798 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9805:9808 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9800:9803 LF.Basics <> ::nat_scope:x_'=?'_x not
+R9799:9799 LF.Tactics <> n:121 var
+R9804:9804 LF.Tactics <> m:122 var
+R9809:9812 LF.Basics <> true constr
+R9818:9820 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9817:9817 LF.Tactics <> n:121 var
+R9821:9821 LF.Tactics <> m:122 var
+prf 10229:10241 <> sillyfun1_odd
+binder 10252:10252 <> n:123
+R10277:10284 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10270:10272 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10259:10267 LF.Tactics <> sillyfun1 def
+R10269:10269 LF.Tactics <> n:123 var
+R10273:10276 LF.Basics <> true constr
+R10290:10292 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10285:10287 LF.Basics <> odd def
+R10289:10289 LF.Tactics <> n:123 var
+R10293:10296 LF.Basics <> true constr
+R10330:10338 LF.Tactics <> sillyfun1 def
+R10362:10365 LF.Basics <> ::nat_scope:x_'=?'_x not
+R10362:10365 LF.Basics <> ::nat_scope:x_'=?'_x not
+R10397:10404 LF.Tactics <> eqb_true thm
+R10397:10404 LF.Tactics <> eqb_true thm
+R10477:10480 LF.Basics <> ::nat_scope:x_'=?'_x not
+R10477:10480 LF.Basics <> ::nat_scope:x_'=?'_x not
+R10520:10527 LF.Tactics <> eqb_true thm
+R10520:10527 LF.Tactics <> eqb_true thm
+prf 10655:10676 <> bool_fn_applied_thrice
+R10700:10703 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10696:10699 LF.Basics <> bool ind
+R10704:10707 LF.Basics <> bool ind
+binder 10692:10692 <> f:124
+R10715:10718 LF.Basics <> bool ind
+binder 10711:10711 <> b:125
+R10741:10743 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10730:10730 LF.Tactics <> f:124 var
+R10733:10733 LF.Tactics <> f:124 var
+R10736:10736 LF.Tactics <> f:124 var
+R10738:10738 LF.Tactics <> b:125 var
+R10744:10744 LF.Tactics <> f:124 var
+R10746:10746 LF.Tactics <> b:125 var
+R10937:10940 LF.Basics <> true constr
+R10937:10940 LF.Basics <> true constr
+R11160:11164 LF.Basics <> false constr
+R11160:11164 LF.Basics <> false constr
+prf 11413:11419 <> eqb_sym
+R11436:11438 Corelib.Init.Datatypes <> nat ind
+binder 11430:11430 <> n:126
+binder 11432:11432 <> m:127
+R11445:11445 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11452:11456 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11463:11463 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11447:11450 LF.Basics <> ::nat_scope:x_'=?'_x not
+R11446:11446 LF.Tactics <> n:126 var
+R11451:11451 LF.Tactics <> m:127 var
+R11458:11461 LF.Basics <> ::nat_scope:x_'=?'_x not
+R11457:11457 LF.Tactics <> m:127 var
+R11462:11462 LF.Tactics <> n:126 var
+prf 11806:11814 <> eqb_trans
+binder 11825:11825 <> n:128
+binder 11827:11827 <> m:129
+binder 11829:11829 <> p:130
+R11849:11856 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11842:11844 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11837:11840 LF.Basics <> ::nat_scope:x_'=?'_x not
+R11836:11836 LF.Tactics <> n:128 var
+R11841:11841 LF.Tactics <> m:129 var
+R11845:11848 LF.Basics <> true constr
+R11870:11877 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11863:11865 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11858:11861 LF.Basics <> ::nat_scope:x_'=?'_x not
+R11857:11857 LF.Tactics <> m:129 var
+R11862:11862 LF.Tactics <> p:130 var
+R11866:11869 LF.Basics <> true constr
+R11884:11886 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11879:11882 LF.Basics <> ::nat_scope:x_'=?'_x not
+R11878:11878 LF.Tactics <> n:128 var
+R11883:11883 LF.Tactics <> p:130 var
+R11887:11890 LF.Basics <> true constr
+R11941:11944 LF.Basics <> ::nat_scope:x_'=?'_x not
+R11941:11944 LF.Basics <> ::nat_scope:x_'=?'_x not
+R11977:11984 LF.Tactics <> eqb_true thm
+R11977:11984 LF.Tactics <> eqb_true thm
+prf 12089:12111 <> split_combine_statement
+binder 12126:12126 <> X:131
+binder 12128:12128 <> Y:132
+R12135:12138 LF.Poly <> list ind
+R12142:12144 LF.Poly <> ::type_scope:x_'*'_x not
+R12141:12141 LF.Tactics <> X:131 var
+R12145:12145 LF.Tactics <> Y:132 var
+binder 12131:12131 <> l:133
+binder 12149:12150 <> l1:134
+binder 12152:12153 <> l2:135
+R12181:12184 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12169:12171 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12160:12165 LF.Poly <> length def
+R12167:12168 LF.Tactics <> l1:134 var
+R12172:12177 LF.Poly <> length def
+R12179:12180 LF.Tactics <> l2:135 var
+R12202:12210 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12198:12200 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12185:12191 LF.Poly <> combine def
+R12196:12197 LF.Tactics <> l2:135 var
+R12193:12194 LF.Tactics <> l1:134 var
+R12201:12201 LF.Tactics <> l:133 var
+R12218:12220 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12211:12215 LF.Tactics <> split def
+R12217:12217 LF.Tactics <> l:133 var
+R12221:12221 LF.Poly <> :::'('_x_','_x_')' not
+R12224:12225 LF.Poly <> :::'('_x_','_x_')' not
+R12228:12228 LF.Poly <> :::'('_x_','_x_')' not
+R12222:12223 LF.Tactics <> l1:134 var
+R12226:12227 LF.Tactics <> l2:135 var
+R13337:13341 LF.Tactics <> split def
+R13337:13341 LF.Tactics <> split def
+prf 13733:13747 <> filter_exercise
+binder 13759:13759 <> X:136
+R13778:13781 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13777:13777 LF.Tactics <> X:136 var
+R13782:13785 LF.Basics <> bool ind
+binder 13770:13773 <> test:137
+R13829:13829 LF.Tactics <> X:136 var
+binder 13825:13825 <> x:138
+R13840:13843 LF.Poly <> list ind
+R13845:13845 LF.Tactics <> X:136 var
+binder 13833:13833 <> l:139
+binder 13835:13836 <> lf:140
+R13884:13899 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13874:13876 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13861:13866 LF.Poly <> filter def
+R13873:13873 LF.Tactics <> l:139 var
+R13868:13871 LF.Tactics <> test:137 var
+R13878:13881 LF.Poly <> :::x_'::'_x not
+R13877:13877 LF.Tactics <> x:138 var
+R13882:13883 LF.Tactics <> lf:140 var
+R13906:13908 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13900:13903 LF.Tactics <> test:137 var
+R13905:13905 LF.Tactics <> x:138 var
+R13909:13912 LF.Basics <> true constr
+def 14287:14293 <> forallb
+binder 14296:14296 <> X:141
+R14315:14318 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14314:14314 LF.Tactics <> X:141 var
+R14319:14322 LF.Basics <> bool ind
+binder 14307:14310 <> test:142
+R14330:14333 LF.Poly <> list ind
+R14335:14335 LF.Tactics <> X:141 var
+binder 14326:14326 <> l:143
+R14340:14343 LF.Basics <> bool ind
+R14358:14358 LF.Tactics <> l:143 var
+R14371:14372 LF.Poly <> :::'['_']' not
+R14377:14380 LF.Basics <> true constr
+R14389:14392 LF.Poly <> :::x_'::'_x not
+R14410:14413 LF.Tactics <> test:142 var
+R14453:14457 LF.Basics <> false constr
+R14424:14430 LF.Tactics <> forallb:144 def
+R14432:14435 LF.Tactics <> test:142 var
+def 14477:14490 <> test_forallb_1
+R14517:14519 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14494:14500 LF.Tactics <> forallb def
+R14506:14506 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14508:14508 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14510:14510 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14512:14512 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14514:14514 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14516:14516 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14502:14504 LF.Basics <> odd def
+R14520:14523 LF.Basics <> true constr
+def 14559:14572 <> test_forallb_2
+R14602:14604 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14576:14582 LF.Tactics <> forallb def
+R14589:14589 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14595:14595 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14601:14601 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14590:14594 LF.Basics <> false constr
+R14596:14600 LF.Basics <> false constr
+R14584:14587 LF.Basics <> negb def
+R14605:14608 LF.Basics <> true constr
+def 14644:14657 <> test_forallb_3
+R14683:14685 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14661:14667 LF.Tactics <> forallb def
+R14674:14674 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14676:14676 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14678:14678 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14680:14680 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14682:14682 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R14669:14672 LF.Basics <> even def
+R14686:14690 LF.Basics <> false constr
+def 14726:14739 <> test_forallb_4
+R14761:14763 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14743:14749 LF.Tactics <> forallb def
+R14759:14760 LF.Poly <> :::'['_']' not
+R14752:14754 LF.Basics <> eqb def
+R14764:14767 LF.Basics <> true constr
+def 14805:14811 <> existsb
+binder 14814:14814 <> X:146
+R14833:14836 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14832:14832 LF.Tactics <> X:146 var
+R14837:14840 LF.Basics <> bool ind
+binder 14825:14828 <> test:147
+R14848:14851 LF.Poly <> list ind
+R14853:14853 LF.Tactics <> X:146 var
+binder 14844:14844 <> l:148
+R14858:14861 LF.Basics <> bool ind
+R14876:14876 LF.Tactics <> l:148 var
+R14889:14890 LF.Poly <> :::'['_']' not
+R14895:14899 LF.Basics <> false constr
+R14908:14911 LF.Poly <> :::x_'::'_x not
+R14929:14932 LF.Tactics <> test:147 var
+R14961:14967 LF.Tactics <> existsb:149 def
+R14969:14972 LF.Tactics <> test:147 var
+R14942:14945 LF.Basics <> true constr
+def 14995:15008 <> test_existsb_1
+R15037:15039 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15012:15018 LF.Tactics <> existsb def
+R15028:15028 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15030:15030 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15032:15032 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15034:15034 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15036:15036 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15021:15023 LF.Basics <> eqb def
+R15040:15044 LF.Basics <> false constr
+def 15080:15093 <> test_existsb_2
+R15134:15136 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15097:15103 LF.Tactics <> existsb def
+R15117:15117 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15122:15122 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15127:15127 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15133:15133 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15118:15121 LF.Basics <> true constr
+R15123:15126 LF.Basics <> true constr
+R15128:15132 LF.Basics <> false constr
+R15106:15109 LF.Basics <> andb def
+R15111:15114 LF.Basics <> true constr
+R15137:15140 LF.Basics <> true constr
+def 15176:15189 <> test_existsb_3
+R15218:15220 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15193:15199 LF.Tactics <> existsb def
+R15205:15205 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15207:15207 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15209:15209 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15211:15211 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15213:15213 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15215:15215 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15217:15217 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15201:15203 LF.Basics <> odd def
+R15221:15224 LF.Basics <> true constr
+def 15260:15273 <> test_existsb_4
+R15292:15294 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15277:15283 LF.Tactics <> existsb def
+R15290:15291 LF.Poly <> :::'['_']' not
+R15285:15288 LF.Basics <> even def
+R15295:15299 LF.Basics <> false constr
+def 15339:15346 <> existsb'
+binder 15349:15349 <> X:151
+R15368:15371 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15367:15367 LF.Tactics <> X:151 var
+R15372:15375 LF.Basics <> bool ind
+binder 15360:15363 <> test:152
+R15383:15386 LF.Poly <> list ind
+R15388:15388 LF.Tactics <> X:151 var
+binder 15379:15379 <> l:153
+R15393:15396 LF.Basics <> bool ind
+R15405:15408 LF.Basics <> negb def
+R15411:15417 LF.Tactics <> forallb def
+R15444:15444 LF.Tactics <> l:153 var
+binder 15424:15424 <> x:154
+R15429:15432 LF.Basics <> negb def
+R15435:15438 LF.Tactics <> test:152 var
+R15440:15440 LF.Tactics <> x:154 var
+def 15457:15471 <> test_existsb'_1
+R15501:15503 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15475:15482 LF.Tactics <> existsb' def
+R15492:15492 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15494:15494 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15496:15496 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15498:15498 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15500:15500 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15485:15487 LF.Basics <> eqb def
+R15504:15508 LF.Basics <> false constr
+def 15544:15558 <> test_existsb'_2
+R15600:15602 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15562:15569 LF.Tactics <> existsb' def
+R15583:15583 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15588:15588 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15593:15593 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15599:15599 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15584:15587 LF.Basics <> true constr
+R15589:15592 LF.Basics <> true constr
+R15594:15598 LF.Basics <> false constr
+R15572:15575 LF.Basics <> andb def
+R15577:15580 LF.Basics <> true constr
+R15603:15606 LF.Basics <> true constr
+def 15642:15656 <> test_existsb'_3
+R15686:15688 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15660:15667 LF.Tactics <> existsb' def
+R15673:15673 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15675:15675 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15677:15677 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15679:15679 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15681:15681 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15683:15683 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15685:15685 LF.Poly <> :::'['_x_';'_'..'_';'_x_']' not
+R15669:15671 LF.Basics <> odd def
+R15689:15692 LF.Basics <> true constr
+def 15728:15742 <> test_existsb'_4
+R15762:15764 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15746:15753 LF.Tactics <> existsb' def
+R15760:15761 LF.Poly <> :::'['_']' not
+R15755:15758 LF.Basics <> even def
+R15765:15769 LF.Basics <> false constr
+prf 15806:15821 <> existsb_existsb'
+binder 15833:15833 <> X:155
+R15852:15855 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15851:15851 LF.Tactics <> X:155 var
+R15856:15859 LF.Basics <> bool ind
+binder 15844:15847 <> test:156
+R15867:15870 LF.Poly <> list ind
+R15872:15872 LF.Tactics <> X:155 var
+binder 15863:15863 <> l:157
+R15894:15896 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15880:15886 LF.Tactics <> existsb def
+R15893:15893 LF.Tactics <> l:157 var
+R15888:15891 LF.Tactics <> test:156 var
+R15897:15904 LF.Tactics <> existsb' def
+R15911:15911 LF.Tactics <> l:157 var
+R15906:15909 LF.Tactics <> test:156 var
+R16085:16092 LF.Tactics <> existsb' def
+R16173:16180 LF.Tactics <> existsb' def
+R16216:16223 LF.Tactics <> existsb' def
